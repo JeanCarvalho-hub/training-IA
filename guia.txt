@@ -1,0 +1,5 @@
+# atribuir funções
+# aprender agendar e remarcar 
+
+temos que refazer o json para adaptar para 
+empresas
